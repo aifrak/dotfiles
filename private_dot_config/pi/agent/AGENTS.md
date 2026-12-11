@@ -183,9 +183,6 @@ Require explicit user approval before running:
 
 #### Tests
 
-- Test modules should have `async: true` when possible, unless:
-  - Usage of feature flags
-  - Fixtures with values that are unique
 - When testing LiveView rendered output:
   1. Use LiveViewTest functions first (`has_element?/3`, `element/3`, `render/1`, ...)
   2. Fallback: LazyHTML for complex DOM queries
